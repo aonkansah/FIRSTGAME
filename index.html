@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeLaunch Academy</title>
+    <meta
+      name="description"
+      content="Learn HTML, CSS, JavaScript, Python, and SQL in one beginner-friendly learning website."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <p class="eyebrow">Learn by building</p>
+      <h1>CodeLaunch Academy</h1>
+      <p>
+        A simple website where you can learn core coding programs in one place:
+        <strong>HTML, CSS, JavaScript, Python, and SQL</strong>.
+      </p>
+      <div class="hero-actions">
+        <a class="cta" href="#tracks">Start Learning</a>
+        <a class="cta ghost" href="#preview-guide">Preview Guide</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="preview-guide" class="section">
+        <h2>How to Preview This Site</h2>
+        <p class="section-intro">
+          If your preview did not load before, run the local server command below and open the URL.
+        </p>
+        <pre><code>python3 -m http.server 8000</code></pre>
+        <p class="preview-url">Then open: <strong>http://localhost:8000</strong></p>
+      </section>
+
+      <section id="tracks" class="section">
+        <h2>Learning Tracks</h2>
+        <p class="section-intro">Follow these tracks in order to build a strong coding base.</p>
+        <div class="grid">
+          <article class="card">
+            <h3>1) HTML Foundations</h3>
+            <p>Build page structure with headings, sections, forms, images, and links.</p>
+            <ul>
+              <li>Semantic structure</li>
+              <li>Forms and validation</li>
+              <li>Accessibility basics</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>2) CSS Styling</h3>
+            <p>Style your pages with colors, layouts, responsive design, and spacing systems.</p>
+            <ul>
+              <li>Typography and spacing</li>
+              <li>Flexbox and Grid</li>
+              <li>Mobile-friendly layouts</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>3) JavaScript Logic</h3>
+            <p>Make your web pages interactive using events, conditions, loops, and DOM updates.</p>
+            <ul>
+              <li>Variables and functions</li>
+              <li>DOM manipulation</li>
+              <li>Async basics</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>4) Python Programming</h3>
+            <p>Practice clean programming with Python fundamentals and mini automation scripts.</p>
+            <ul>
+              <li>Data types and loops</li>
+              <li>Functions and files</li>
+              <li>Beginner automation ideas</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>5) SQL Databases</h3>
+            <p>Store and query data using SQL from beginner-level queries to useful joins.</p>
+            <ul>
+              <li>SELECT queries</li>
+              <li>Filtering and sorting</li>
+              <li>Simple joins</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>6) Project Integration</h3>
+            <p>Combine all languages in real projects so you actually retain what you learn.</p>
+            <ul>
+              <li>Portfolio website</li>
+              <li>Task tracker app</li>
+              <li>Data report dashboard</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section playground">
+        <h2>Mini Code Playground</h2>
+        <p class="section-intro">Switch languages to study examples quickly.</p>
+        <div class="playground-controls">
+          <label for="language">Language:</label>
+          <select id="language">
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="javascript">JavaScript</option>
+            <option value="python">Python</option>
+            <option value="sql">SQL</option>
+          </select>
+          <button id="copy-btn" type="button">Copy Snippet</button>
+        </div>
+        <pre><code id="snippet">Loading snippet...</code></pre>
+        <p id="copy-status" class="copy-status" aria-live="polite"></p>
+      </section>
+
+      <section class="section tips">
+        <h2>Weekly Study Plan</h2>
+        <ol>
+          <li><strong>Mon-Tue:</strong> Learn one concept with notes.</li>
+          <li><strong>Wed-Thu:</strong> Build a tiny project from that concept.</li>
+          <li><strong>Fri:</strong> Share your project on GitHub and ask for feedback.</li>
+          <li><strong>Weekend:</strong> Review mistakes and improve your project.</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made for your coding journey 🚀</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
